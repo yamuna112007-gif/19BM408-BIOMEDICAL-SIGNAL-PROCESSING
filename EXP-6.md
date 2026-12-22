@@ -68,16 +68,14 @@ Plot magnitude and phase response.
 
 # MATLAB CODE :
 
-<img width="623" height="1040" alt="image" src="https://github.com/user-attachments/assets/facd70fa-bfa5-4de9-8e2b-6f5bad30b0ee" />
+<img width="838" height="1279" alt="image" src="https://github.com/user-attachments/assets/419e17a2-92d3-4761-9837-df919895b167" />
 
-<img width="623" height="1040" alt="image" src="https://github.com/user-attachments/assets/415cab56-3dfd-4166-9068-c5b4400d11b3" />
-
-<img width="1594" height="1206" alt="image" src="https://github.com/user-attachments/assets/1e8e9ff9-61ae-407e-a111-b7c6cd79883e" />
+<img width="1186" height="1280" alt="image" src="https://github.com/user-attachments/assets/14d80524-da77-4291-8815-8b9bd0b7344a" />
 
 # OUTPUT GRAPH :
 
-<img width="839" height="1280" alt="image" src="https://github.com/user-attachments/assets/e9ad0472-11aa-47a5-8993-cbc1a9e5ca75" />
+<img width="1240" height="1280" alt="image" src="https://github.com/user-attachments/assets/2fd2ea92-8283-4e8a-a152-8cc25385ba91" />
 
 # RESULT:
 
-<img width="1598" height="716" alt="image" src="https://github.com/user-attachments/assets/f682170f-f432-47ff-a5ad-d2fed6dcc05e" />
+<img width="1599" height="948" alt="image" src="https://github.com/user-attachments/assets/d73ee2f0-dbee-45c7-bb11-b52ef3723375" />
