@@ -64,10 +64,17 @@ The steps involved are:
 
 # MATLAB CODE :
 
+<img width="1123" height="1280" alt="image" src="https://github.com/user-attachments/assets/0a0d6054-69be-4eb4-9c20-d7227e5fb701" />
+
+<img width="827" height="1280" alt="image" src="https://github.com/user-attachments/assets/9bb4c5de-3a30-4d71-a5e0-8a588e95ea86" />
+
 # OUTPUT GRAPH :
 
+<img width="972" height="1280" alt="image" src="https://github.com/user-attachments/assets/b311f703-d2fe-4a0c-a967-f6305be400f7" />
+
 # RESULT:
-A digital Butterworth low pass filter satisfying the given constraints was successfully designed using the bilinear transformation method and its frequency response was verified using MATLAB.
+
+<img width="1296" height="599" alt="image" src="https://github.com/user-attachments/assets/27f2674a-8353-42d9-b964-0ff55f552ca8" />
 
 
 
